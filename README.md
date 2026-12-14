@@ -1,5 +1,7 @@
 # AWS Infrastructure Assistant
 
+[Daily learning log](LEARNING.md) · [Day 01 lab](labs/01-json-rpc/README.md)
+
 Phase 1 teaches the message format underlying MCP. It runs locally with Python 3.12 and has no runtime dependencies. No AWS account, model, HTTP service or MCP SDK is involved.
 
 1. Read [MCP fundamentals](docs/mcp-fundamentals.md).
