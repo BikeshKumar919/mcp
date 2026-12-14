@@ -1,0 +1,7 @@
+{"jsonrpc":"2.0","id":1,"method":"add","params":{"a":10,"b":20}}
+{"jsonrpc":"2.0","method":"add","params":{"a":3,"b":4}}
+{"jsonrpc":"2.0","id":"b","method":"subtract"}
+{"jsonrpc":"2.0","id":3,"method":"add","params":{"a":"10","b":20}}
+{}
+{
+{"jsonrpc":"2.0","id":0,"method":"add","params":{"a":-5,"b":5}}
