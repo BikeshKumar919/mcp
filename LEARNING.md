@@ -18,3 +18,11 @@ The [sample stream](labs/01-json-rpc/examples.jsonl) ends with a broken line fol
 [Run the lab](labs/01-json-rpc/README.md) · [Read the handler](labs/01-json-rpc/json_rpc.py)
 
 **Next question** — How does an MCP client discover a tool's name and input schema without reading the server code?
+
+## Day 02 · 16 December 2026 · First MCP server over STDIO
+
+The SDK reads decorated functions and publishes their signatures through `tools/list`. The RPC method stays `tools/call` while the tool name moves into `params.name`. Inspector discovered all three tools and returned a structured total of 30 for 10 + 20.
+
+The [wire replay](labs/02-minimal-mcp-server/README.md) showed two details worth remembering. Closing stdin too early interrupted pending replies. Waiting for each response fixed that. Sending "oops" as an integer produced a tool result with `isError` set to true. The RPC envelope still carried a result.
+
+All 26 tests passed on Windows. Next question — how will a Python client manage the child process and discover tools without hardcoded messages?

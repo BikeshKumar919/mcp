@@ -10,4 +10,6 @@ Phase 1 teaches the message format underlying MCP. It runs locally with Python 3
 
 uv manages the Python environment and locked development dependencies. [pytest](https://pypi.org/project/pytest/9.2.0/) runs the examples as assertions. [Ruff](https://pypi.org/project/ruff/0.17.7/) checks style and formatting. The first sync may need internet access for packages.
 
-Phase 2 awaits approval. It will introduce an SDK server and Inspector.
+## Day 02 · First MCP server
+
+[Run the STDIO lab](labs/02-minimal-mcp-server/README.md) to discover three tools with Inspector and inspect six JSON-RPC exchanges. Python 3.12 and uv run the replay. Node is optional for Inspector. The next phase will cover the standalone SDK client.
