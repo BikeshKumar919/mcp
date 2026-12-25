@@ -12,4 +12,8 @@ uv manages the Python environment and locked development dependencies. [pytest](
 
 ## Day 02 · First MCP server
 
-[Run the STDIO lab](labs/02-minimal-mcp-server/README.md) to discover three tools with Inspector and inspect six JSON-RPC exchanges. Python 3.12 and uv run the replay. Node is optional for Inspector. The next phase will cover the standalone SDK client.
+[Run the STDIO lab](labs/02-minimal-mcp-server/README.md) to discover three tools with Inspector and inspect six JSON-RPC exchanges. Python 3.12 and uv run the replay. Node is optional for Inspector.
+
+## Day 03 · Standalone Python client
+
+[Run the client lab](labs/03-stdio-client/README.md) to launch the Day 02 server, inspect tool schemas and choose a tool from the command line. Try discovery with `uv run --locked python labs/03-stdio-client/client.py`.

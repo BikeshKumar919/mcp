@@ -26,3 +26,11 @@ The SDK reads decorated functions and publishes their signatures through `tools/
 The [wire replay](labs/02-minimal-mcp-server/README.md) showed two details worth remembering. Closing stdin too early interrupted pending replies. Waiting for each response fixed that. Sending "oops" as an integer produced a tool result with `isError` set to true. The RPC envelope still carried a result.
 
 All 26 tests passed on Windows. Next question — how will a Python client manage the child process and discover tools without hardcoded messages?
+
+## Day 03 · 25 December 2026 · Standalone STDIO client
+
+The [Python client](labs/03-stdio-client/client.py) starts Day 02's server inside `async with`. Entering the context discovers the server. Leaving it closes the pipes and cleans up the child, even on an early return. Each await pauses the coroutine while the event loop can handle other work.
+
+The [lab](labs/03-stdio-client/README.md) showed three failure points. A JSON array failed before startup, a missing tool failed after discovery, and an invalid integer reached the server and returned a tool error. Adding 10 and 20 returned a structured total of 30. All 33 tests passed on Windows.
+
+Next question — who starts and stops the server when the transport changes to Streamable HTTP?
